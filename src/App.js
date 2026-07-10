@@ -1,24 +1,26 @@
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import HeaderComp from "./component/common/HeaderComp";
+import FooterComp from "./component/common/FooterComp";
+import HomeComp from "./component/pages/HomeComp";
+import AboutComp from "./component/pages/AboutComp";
+import ContactComp from "./component/pages/ContactComp";
+//
+import ContactUsListComp from "./component/pages/ContactUsListComp";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+      <HeaderComp />
+
+      <Routes>
+        <Route path="/" element={<HomeComp />} />
+        <Route path="/about" element={<AboutComp />} />
+        <Route path="/contact" element={<ContactComp />} />
+        <Route path="/contactlist" element={<ContactUsListComp />} />
+      </Routes>
+
+      <FooterComp />
+    </BrowserRouter>
   );
 }
 

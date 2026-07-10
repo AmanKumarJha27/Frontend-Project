@@ -3,6 +3,18 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+import "../src/assets/css/bootstrap.css";
+import "../src/assets/js/dl-menu/component.css";
+import "../src/assets/css/slick.css";
+import "../src/assets/css/font-awesome.min.css";
+import "../src/assets/css/svg.css";
+import "../src/assets/css/prettyPhoto.css";
+import "../src/assets/css/shortcodes.css";
+import "../src/assets/css/widget.css";
+import "../src/assets/css/typography.css";
+import "../src/assets/style.css";
+import "../src/assets/css/color.css";
+import "../src/assets/css/responsive.css";
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
